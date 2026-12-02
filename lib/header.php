@@ -1,3 +1,11 @@
+<?php require_once 'Database.php';
+
+$database = new Database();
+
+$pdo = $database->connect();
+
+echo "Database verbinding gelukt!";
+?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
